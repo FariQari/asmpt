@@ -1,0 +1,6 @@
+{
+  "dest": "../dist/asmtp-design-system",
+  "lib": {
+    "entryFile": "src/public-api.ts"
+  }
+}

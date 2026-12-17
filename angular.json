@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "cli": {
+    "analytics": false
+  },
+  "projects": {
+    "asmtp-design-system": {
+      "projectType": "library",
+      "root": "asmtp-design-system",
+      "sourceRoot": "asmtp-design-system/src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "asmtp-design-system/ng-package.json",
+            "tsConfig": "asmtp-design-system/tsconfig.lib.json"
+          }
+        }
+      }
+    },
+    "asmtp-demo": {
+      "projectType": "application",
+      "root": "asmtp-demo",
+      "sourceRoot": "asmtp-demo/src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/asmtp-demo",
+            "index": "asmtp-demo/src/index.html",
+            "browser": "asmtp-demo/src/main.ts",
+            "tsConfig": "asmtp-demo/tsconfig.app.json"
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "asmtp-demo:build"
+          }
+        }
+      }
+    }
+  }
+}

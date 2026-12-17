@@ -1,0 +1,22 @@
+# Abhängigkeiten und lokale Paketarchive
+node_modules/
+*.tgz
+
+# Angular-Builds und CLI-Cache
+dist/
+out-tsc/
+.angular/
+.sass-cache/
+
+# Testabdeckung
+coverage/
+
+# Paketmanager-Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Betriebssystemdateien
+.DS_Store
+Thumbs.db
